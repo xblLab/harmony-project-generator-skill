@@ -1,0 +1,23 @@
+{
+  "skill_name": "harmony-project-generator",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "创建一个鸿蒙项目",
+      "expected_output": "A complete HarmonyOS project structure with replaced placeholders",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "生成一个 HarmonyOS 应用，项目名称为 MyFitness，包名为 com.mycompany.fitness",
+      "expected_output": "Generated project with MyFitness name and com.mycompany.fitness bundle name",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "新建鸿蒙项目 TestApp，输出到 ./test-output",
+      "expected_output": "Project created at ./test-output with TestApp as the app name",
+      "files": []
+    }
+  ]
+}
